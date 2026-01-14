@@ -1,0 +1,9 @@
+package Chapter01;
+
+public class Hello01 {
+
+	public static void main(String[] args) {
+		System.out.println("hi");
+	}
+
+}
